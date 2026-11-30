@@ -8,8 +8,8 @@ or private data from the old PC.
 
 ## First steps on the new PC
 
-1. Copy this `setup/new-laptop` folder to the new PC by your preferred method.
-   A fresh clone of the old PC's repository may not contain this uncommitted kit.
+1. Sign in to GitHub on the new PC, then clone this private repository with
+   `gh repo clone asnasim145/ubuntu-laptop-setup` or your preferred Git client.
 2. Read [CODEX-PROMPT.md](CODEX-PROMPT.md) and give its prompt to Codex on the
    new PC. Let Codex inspect the new environment and ask which groups you want.
 3. Run `bash 00-preflight.sh` to see what is already present. The other scripts

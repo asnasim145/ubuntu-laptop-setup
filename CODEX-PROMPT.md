@@ -1,8 +1,8 @@
 # Prompt for Codex on the new Ubuntu laptop
 
-Copy the text below into a new Codex conversation on the new laptop. Put this
-entire `setup/new-laptop` folder in Codex's working directory or tell Codex
-where you copied it.
+Copy the text below into a new Codex conversation on the new laptop after
+cloning `asnasim145/ubuntu-laptop-setup`. Run Codex from that clone or tell
+Codex where it is.
 
 ---
 
